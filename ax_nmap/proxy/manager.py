@@ -17,7 +17,7 @@ from ax_nmap.core.validation import ValidationError, validate_proxy_uri
 
 class ProxyManager:
     """Checks proxy reachability against a fixed benign HTTPS endpoint only."""
-    CHECK_URL = "https://example.com/"
+    CHECK_URL = "https://ipinfo.io/"
 
     def __init__(self) -> None:
         ensure_directories()
