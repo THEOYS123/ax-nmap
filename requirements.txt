@@ -1,0 +1,3 @@
+# Core toolkit uses Python standard library only.
+# Optional SOCKS5 proxy checking:
+PySocks>=1.7.1

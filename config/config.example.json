@@ -1,0 +1,17 @@
+{
+  "version": 1,
+  "release_api_url": "",
+  "scan_timeout_seconds": 900,
+  "comprehensive_timeout_seconds": 1800,
+  "max_cidr_hosts": 16,
+  "default_ports": "1-1024",
+  "proxy_enabled": false,
+  "nse_scripts": [
+    "ssl-cert",
+    "http-headers",
+    "ssh2-enum-algos",
+    "smb-protocols",
+    "smb2-security-mode",
+    "dns-recursion"
+  ]
+}
