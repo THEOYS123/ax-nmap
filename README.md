@@ -39,13 +39,9 @@ Ekstrak ZIP ke direktori yang mudah diakses. Contoh bila ZIP berada di folder Do
 
 ```bash
 termux-setup-storage
-cd ~/storage/downloads
-unzip AX-NMAP-TOOLKIT.zip
-cd AX-NMAP-TOOLKIT
+cd ax-nmap
 bash installer.sh
 ```
-
-Jika ZIP diekstrak ke lokasi lain, sesuaikan `cd` dengan lokasi sebenarnya.
 
 Jalankan aplikasi:
 
